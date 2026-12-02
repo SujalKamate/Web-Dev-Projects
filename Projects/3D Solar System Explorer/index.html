@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore an interactive 3D-style solar system.">
+  <title>Solar System Explorer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="#">ORBIT<span>AL</span></a>
+    <span class="status">SOLAR SYSTEM EXPLORER</span>
+  </header>
+
+  <main class="layout">
+    <section class="intro">
+      <p class="eyebrow">EXPLORE OUR COSMIC NEIGHBORHOOD</p>
+      <h1>THE SOLAR<br><span>SYSTEM</span></h1>
+      <p class="description">
+        Discover the planets, explore their worlds, and travel
+        through our fascinating solar system.
+      </p>
+      <div class="controls">
+        <button id="pauseButton">Pause Orbit</button>
+        <button id="resetButton" class="secondary">Reset View</button>
+      </div>
+      <div class="planet-info" id="planetInfo">
+        <p class="eyebrow">SELECT A PLANET</p>
+        <h2 id="planetName">Earth</h2>
+        <p id="planetDescription">
+          Our home planet, the only known world to support life.
+        </p>
+      </div>
+    </section>
+
+    <section class="universe" aria-label="Animated solar system">
+      <div class="stars"></div>
+      <div class="orbit orbit-mercury"><button class="planet mercury" data-planet="Mercury" aria-label="Mercury"></button></div>
+      <div class="orbit orbit-venus"><button class="planet venus" data-planet="Venus" aria-label="Venus"></button></div>
+      <div class="orbit orbit-earth"><button class="planet earth" data-planet="Earth" aria-label="Earth"></button></div>
+      <div class="orbit orbit-mars"><button class="planet mars" data-planet="Mars" aria-label="Mars"></button></div>
+      <div class="orbit orbit-jupiter"><button class="planet jupiter" data-planet="Jupiter" aria-label="Jupiter"></button></div>
+      <div class="orbit orbit-saturn"><button class="planet saturn" data-planet="Saturn" aria-label="Saturn"></button></div>
+      <div class="orbit orbit-uranus"><button class="planet uranus" data-planet="Uranus" aria-label="Uranus"></button></div>
+      <div class="orbit orbit-neptune"><button class="planet neptune" data-planet="Neptune" aria-label="Neptune"></button></div>
+      <div class="sun" aria-label="Sun"></div>
+    </section>
+  </main>
+
+  <footer>MADE FOR EXPLORERS · OUR SOLAR SYSTEM</footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+
+{
+  "title": "3D Solar System Explorer",
+  "description": "Explore an animated solar system and discover interesting facts about all eight planets.",
+  "author": {
+    "name": "Hafizur974",
+    "github": "Hafizur974"
+  },
+  "tags": [
+    "astronomy",
+    "education",
+    "space",
+    "animation",
+    "interactive"
+  ],
+  "entry": "index.html"
+}
